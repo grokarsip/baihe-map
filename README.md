@@ -6,7 +6,7 @@ Situs statis ini mandiri di GitHub Pages: katalog dan sinopsis utuh dimuat dari 
 
 - Hub: `index.html`
 - Rak: `pages/*.html`
-- Situs: https://musearchive.github.io/baihe-map/
-- Kembali ke arsip utama: https://musearchive.github.io/baihe-arsip/
+- Situs: https://grokarsip.github.io/baihe-map/
+- Kembali ke arsip utama: https://grokarsip.github.io/baihe-arsip/
 
 GitHub Pages menerbitkan dari `main` (root `/`). Berkas `.nojekyll` di root membuat Pages melewati Jekyll.
